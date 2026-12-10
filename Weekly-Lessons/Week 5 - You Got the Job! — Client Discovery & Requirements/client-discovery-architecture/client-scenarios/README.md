@@ -1,16 +1,28 @@
-# Client Scenario — Migration Discovery with AWS Transform
+# Client Scenario — Northstar Financial Services
 
-[Back to Week 3](../../README.md)
+[Back to Week 5](../../README.md)
 
-**Our Week 3 cheat code: AWS Transform.**
+**Optional discovery accelerator: AWS Transform.**
 
-AWS Transform uses agentic AI to help assess, plan, and accelerate migrations and modernization. We will showcase it using a simulated RVTools inventory, then connect its output to the questions a cloud architect must ask a client.
+AWS Transform uses agentic AI to help assess, plan, and accelerate migrations and modernization. If time and access permit, we can showcase it using a simulated RVTools inventory, then connect its output to the questions a cloud architect must ask a client.
 
 ## The client
 
-A fictional company wants to move VMware workloads to AWS. Leadership says, “We want better resilience and lower costs.” The infrastructure team supplies an RVTools inventory, but application owners have not confirmed recovery targets, dependencies, migration strategies, deadlines, or budget.
+Northstar Financial Services is a fictional financial services company evaluating migration of its data center workloads to AWS. Leadership says, “We want better resilience and lower costs.” The infrastructure team supplies an RVTools inventory, but application owners have not confirmed recovery targets, dependencies, migration strategies, deadlines, or budget.
 
 Your role is to lead discovery and use AI-assisted analysis to inform a recommendation.
+
+## Confirmed client requirements
+
+- Migrate applications from its data center to AWS.
+- Establish a secure multi-account environment.
+- Connect its corporate network to AWS.
+- Implement centralized security.
+- Automate infrastructure deployments.
+- Configure monitoring and alerting.
+- Improve availability and disaster recovery.
+
+Budget, IP ranges, regulatory obligations, application dependencies and recovery targets remain TBD. AI is an optional opportunity, not a confirmed requirement.
 
 ## Five core questions
 
@@ -71,7 +83,7 @@ Ask:
 
 **Takeaway:** AWS Transform accelerates analysis; the architect still validates evidence, clarifies business requirements, and explains tradeoffs.
 
-Add a brief tool-assisted observation to your discovery notes: **what we learned, what remains unknown, and who must confirm it**. Continue using the [Week 3 assignment](../assignments/README.md).
+Add a brief tool-assisted observation to your discovery notes: **what we learned, what remains unknown, and who must confirm it**. Continue using the [Week 5 assignment](../assignments/README.md).
 
 Client answers introduced during role-play are fictional assumptions, not facts contained in the workbook.
 
