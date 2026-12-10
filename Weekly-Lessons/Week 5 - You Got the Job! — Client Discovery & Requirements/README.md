@@ -27,7 +27,9 @@ Conduct discovery, distinguish facts from assumptions, select and defend AWS ser
 - [Homework assignment](client-discovery-architecture/assignments/README.md)
 - [Student submission template](client-discovery-architecture/assignments/student-template.md)
 
-No paid AWS deployment is required. Bring your discovery notes and diagram to the next session.
+- [Optional hands-on Terraform lab](terraform-northstar/README.md)
+
+No paid AWS deployment is required for homework. The optional lab creates billable AWS resources. Bring your discovery notes and diagram to the next session.
 
 **TRANSLATE → IMPLEMENT → DEMONSTRATE**
 
