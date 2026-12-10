@@ -1,6 +1,6 @@
 # Solution Proposals
 
-[Back to Week 3](../../README.md)
+[Back to Week 5](../../README.md)
 
 ## Goal
 
@@ -20,3 +20,5 @@ Explain a migration recommendation in terms a client can evaluate.
 Avoid a firm quote or promised migration date when requirements are unknown. Separate confirmed facts, estimates, and assumptions.
 
 **Success:** A reader can see why the approach fits the business, what evidence supports it, and which decisions remain open.
+
+Map all seven Northstar requirements to proposed services and validation criteria. Explain RDS versus DynamoDB and EC2 versus Lambda; identify an optional AI opportunity without treating it as a confirmed requirement.
